@@ -1,0 +1,8 @@
+
+// Quiz scenarios
+const scenarios = [
+  { id: "bp1", module: "Balanced Plate", /* ... */ },
+  { id: "hy1", module: "Hydration", /* ... */ },
+  { id: "sn1", module: "Smart Snacking", /* ... */ }
+];
+
